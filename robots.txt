@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://abdulrahimkat-byte.github.io/sitemap.xml
